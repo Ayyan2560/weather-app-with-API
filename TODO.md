@@ -1,0 +1,24 @@
+- [x] Edit index.html: Add error div with id="error", move input inside form
+- [x] Edit script.js: Change "cityname" to "cityInput", update error handling to use "error" div, add click listener to button
+- [x] Edit style.css: Add basic styles for layout and appearance
+- [x] Test the app: Launch in browser, test valid city, test empty input, test invalid city
+- [x] Add country name to city display
+- [x] Add feels like temperature and pressure to weather details
+- [x] Improve CSS with better styling
+- [x] Add Font Awesome icons for weather
+- [x] Add loading animation
+- [x] Further CSS improvements
+- [x] Change background to animated solid colors
+- [x] Improve background to animated gradient
+- [x] Make error div show only on error
+- [x] Improve CSS with animations and glow effects
+- [x] Change title to Weather App
+- [x] Add focus style to input
+- [x] Add pulse animation to loading icon
+- [x] Add mobile responsiveness
+- [x] Add fade-in animation to title
+- [x] Add slide-in animation to search box
+- [x] Add footer with credits
+- [x] Update footer to include "Made by AyyAN Rizwan4"
+- [x] Add Google Fonts for professional typography
+- [x] Add subtle border to weather result
